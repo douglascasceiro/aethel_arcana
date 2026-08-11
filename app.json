@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "aethel_arcana_scaffold",
-    "slug": "aethel_arcana_scaffold",
+    "name": "Aethel Arcana",
+    "slug": "aethel-arcana",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "aethelarcanascaffold",
+    "scheme": "aethelarcana",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon"

@@ -1,6 +1,6 @@
-# Welcome to your Expo app 👋
+# Aethel Arcana
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Projeto mobile-first construído com [Expo](https://expo.dev) + [React Native](https://reactnative.dev), rodando a partir da mesma base de código na web, iOS e Android via [Expo Router](https://docs.expo.dev/router/introduction).
 
 ## Get started
 
