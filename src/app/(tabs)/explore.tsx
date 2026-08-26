@@ -61,8 +61,10 @@ export default function TabTwoScreen() {
         <ThemedView style={styles.sectionsWrapper}>
           <Collapsible title="File-based routing">
             <ThemedText type="small">
-              This app has two screens: <ThemedText type="code">src/app/index.tsx</ThemedText> and{' '}
-              <ThemedText type="code">src/app/explore.tsx</ThemedText>
+              This app has three tabs:{' '}
+              <ThemedText type="code">src/app/(tabs)/index.tsx</ThemedText>,{' '}
+              <ThemedText type="code">src/app/(tabs)/explore.tsx</ThemedText>, and{' '}
+              <ThemedText type="code">src/app/(tabs)/profile.tsx</ThemedText>
             </ThemedText>
             <ThemedText type="small">
               The layout file in <ThemedText type="code">src/app/_layout.tsx</ThemedText> sets up
